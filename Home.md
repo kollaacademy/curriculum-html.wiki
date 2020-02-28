@@ -1,26 +1,95 @@
-# HTML Hypertext Markup Language
+<h1>HTML</h1>
 
-## Table of Content
-A. [Perkenalan](#A-Perkenalan)  
-B. [Silabus](#B-Silabus)  
-C. [Ikhtisar Proyek](#C-Ikhtisar-Proyek) 
-01. [Alat-Alat](#01-Alat-Alat)
-02. [Struktur](#02-Struktur)
-03. [Doctype and Meta](#03-Doctype-and-Meta) 
-04. [SEO]( #04-SEO) 
-05. [Proyek HTML](#05-Proyek-HTML) 
-06. [Images](#06-Images) 
-07. [Hyperlink](#07-Hyperlink) 
-08. [Menu](#08-Menu) 
-09. [Heading](#09-Heading) 
-10. [Footer](#10-Footer) 
-11. [Multipages](#11-Multipages) 
-12. [Tipografi Beranda](12-Tipografi-Beranda)
-13. [Tipografi Tentang](13-Tipografi-Tentang)
-14. [Tipografi Pembayaran](14-Tipografi-Pembayaran)
-15. [Tipografi Beranda](15-Tipografi-Beranda)
-16. [Form](#16-Form)
-17. [Table](#17-Table)
-18. [Aksesibilitas](#18-Aksesibilitas)
-19. [Sertifikasi](#19-Sertifikasi) 
-20. [Referensi](#20-Referensi)
+<table>
+  <tr>
+    <th rowspan="2">NO</th>
+    <th rowspan="2">MATA PELATIHAN</th>
+    <th colspan="2">UNIT KOMPETENSI ACUAN</th>
+    <th colspan="3">PERKIRAAN WAKTU PELATIHAN (JP)</th>
+  </tr>
+  <tr>
+    <td>UNIT KOMPETENSI</td>
+    <td>KODE UNIT KOMPETENSI</td>
+    <td>PENGETAHUAN</td>
+    <td>KETERAMPILAN</td>
+    <td>JUMLAH</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Ekosistem HTML</td>
+    <td>Mengerti posisi HTML dalam ekosistem web</td>
+    <td>html.001</td>
+    <td>3</td>
+    <td>0</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Sintaks dan Tata Bahasa HTML</td>
+    <td>Mengerti sintaks dan tata bahasa dalam HTML</td>
+    <td>html.002</td>
+    <td>3</td>
+    <td>3</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Topografi HTML</td>
+    <td>Menerapkan topografi dalam halaman web</td>
+    <td>html.002</td>
+    <td>3</td>
+    <td>3</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Tipografi HTML</td>
+    <td>Menerapkan tipografi dalam halaman web </td>
+    <td>html.003</td>
+    <td>3</td>
+    <td>3</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Hyperlink HTML</td>
+    <td>Menerapkan hyperlink dalam halaman web</td>
+    <td>html.004</td>
+    <td>3</td>
+    <td>3</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Multimedia HTML</td>
+    <td>Menerapkan multimedia dalam halaman web</td>
+    <td>html.004</td>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Table HTML</td>
+    <td>Menerapkan table dalam halaman web</td>
+    <td>html.005</td>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Form HTML</td>
+    <td>Menerapkan form dalam halaman web</td>
+    <td>html.006</td>
+    <td>3</td>
+    <td>3</td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td colspan="4">Jumlah</td>
+    <td>20</td>
+    <td>19</td>
+    <td>39</td>
+  </tr>
+</table>
